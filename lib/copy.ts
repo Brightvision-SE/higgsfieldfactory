@@ -149,7 +149,7 @@ Style: ${getStyle(brief.stylePreset).label} — ${getStyle(brief.stylePreset).pr
   });
 
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-  const model = process.env.ANTHROPIC_MODEL || "claude-sonnet-4-20250514";
+  const model = process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
   const message = await client.messages.create({
     model,
     max_tokens: 1200,
